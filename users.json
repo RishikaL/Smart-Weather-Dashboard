@@ -1,0 +1,9 @@
+{
+  "rishi": {
+    "salt": "2f25eec72b8325350bd2271281299cd7",
+    "hash": "c91ceced72a76b57ecc3839386daecbec83627a3d5cae24bda1a8e74dffefe70"
+  },
+  "rishika": {
+    "hash": "scrypt:32768:8:1$8HCjleYwuWyolkSv$f83d8cc8597aed74b16e5949cb85793e151eb67680a78183e3d62d3c308ef4aa2651605ab780fda99d4d9e6f69ced8d8f8b8063448b4472feafcb9fc3c4a7317"
+  }
+}
